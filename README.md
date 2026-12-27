@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://gif-avatars.com/img/150x150/naruto.gif" width="150" alt="Naruto animated GIF" />
+<img src="https://media1.tenor.com/m/0l7FYORPrCgAAAAd/naruto-transformation-evolution-oh-yea.gif" width="420" alt="Naruto transformation animated GIF" />
 
-# aashkaanas
+# rezmmi
 
 ### Cybersecurity Learner · Linux Enthusiast · Security Tool Builder
 
@@ -74,8 +74,6 @@ An ongoing security-tool development project focused on reconnaissance and web a
 ---
 
 <div align="center">
-
-<img src="https://gif-avatars.com/img/90x90/naruto.gif" width="90" alt="Naruto animated GIF" />
 
 **Always learning. Always building. Hacking ethically.**
 
