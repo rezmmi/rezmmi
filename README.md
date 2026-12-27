@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/0l7FYORPrCgAAAAd/naruto-transformation-evolution-oh-yea.gif" width="420" alt="Naruto transformation animated GIF" />
+<img src="https://raw.githubusercontent.com/karshdev/naruto-vs-sasuke/main/naruto-gif-24.gif" width="420" alt="Naruto transformation animated GIF" />
 
 # rezmmi
 
